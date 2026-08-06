@@ -1,0 +1,195 @@
+{
+  "fields": {
+    "name": true,
+    "email": true,
+    "phone": true,
+    "address": false,
+    "website": true,
+    "category": true,
+    "maps_url": false,
+    "place_id": false,
+    "city": true,
+    "state": true,
+    "country": false
+  },
+  "search": {
+    "country": "us",
+    "categories": [
+      {
+        "slug": "marketing-agency",
+        "enabled": true,
+        "label": "Marketing agencies",
+        "queries": [
+          "marketing agency",
+          "advertising agency",
+          "digital marketing agency"
+        ]
+      },
+      {
+        "slug": "website-agency",
+        "enabled": true,
+        "label": "Website agencies",
+        "queries": [
+          "website design agency",
+          "web design company",
+          "website development agency"
+        ]
+      },
+      {
+        "slug": "shopify-store",
+        "enabled": true,
+        "label": "Shopify stores & experts",
+        "queries": [
+          "Shopify store",
+          "Shopify expert",
+          "Shopify agency",
+          "Shopify developer"
+        ]
+      },
+      {
+        "slug": "ecommerce-store",
+        "enabled": false,
+        "label": "Online stores",
+        "queries": [
+          "ecommerce store",
+          "online store",
+          "e-commerce agency"
+        ]
+      },
+      {
+        "slug": "seo-agency",
+        "enabled": false,
+        "label": "SEO agencies",
+        "queries": [
+          "SEO agency",
+          "SEO company",
+          "search engine optimization"
+        ]
+      },
+      {
+        "slug": "software-company",
+        "enabled": false,
+        "label": "Software companies",
+        "queries": [
+          "software company",
+          "SaaS company",
+          "software development company"
+        ]
+      },
+      {
+        "slug": "web-designer",
+        "enabled": false,
+        "label": "Freelance web designers",
+        "queries": [
+          "web designer",
+          "freelance web designer",
+          "website designer"
+        ]
+      },
+      {
+        "slug": "restaurant",
+        "enabled": false,
+        "label": "Restaurants",
+        "queries": [
+          "restaurant",
+          "cafe",
+          "bistro"
+        ]
+      },
+      {
+        "slug": "dental-clinic",
+        "enabled": false,
+        "label": "Dental clinics",
+        "queries": [
+          "dentist",
+          "dental clinic",
+          "dental office"
+        ]
+      },
+      {
+        "slug": "real-estate-agency",
+        "enabled": false,
+        "label": "Real estate agencies",
+        "queries": [
+          "real estate agency",
+          "realtor",
+          "real estate office"
+        ]
+      },
+      {
+        "slug": "gym-fitness",
+        "enabled": false,
+        "label": "Gyms & fitness",
+        "queries": [
+          "gym",
+          "fitness center",
+          "personal trainer"
+        ]
+      },
+      {
+        "slug": "salon-spa",
+        "enabled": false,
+        "label": "Salons & spas",
+        "queries": [
+          "hair salon",
+          "beauty salon",
+          "spa"
+        ]
+      },
+      {
+        "slug": "law-firm",
+        "enabled": false,
+        "label": "Law firms",
+        "queries": [
+          "law firm",
+          "attorney",
+          "lawyer office"
+        ]
+      },
+      {
+        "slug": "accounting-firm",
+        "enabled": false,
+        "label": "Accountants",
+        "queries": [
+          "accounting firm",
+          "CPA",
+          "bookkeeper"
+        ]
+      },
+      {
+        "slug": "book-publisher",
+        "enabled": false,
+        "label": "Book publishers",
+        "queries": [
+          "book publisher"
+        ]
+      },
+      {
+        "slug": "literary-agency",
+        "enabled": false,
+        "label": "Literary agencies",
+        "queries": [
+          "literary agency"
+        ]
+      },
+      {
+        "slug": "podcast-production",
+        "enabled": false,
+        "label": "Podcast studios",
+        "queries": [
+          "podcast production company",
+          "podcast studio"
+        ]
+      },
+      {
+        "slug": "audiobook-production",
+        "enabled": false,
+        "label": "Audiobook studios",
+        "queries": [
+          "audiobook production",
+          "audiobook studio"
+        ]
+      }
+    ]
+  }
+}
